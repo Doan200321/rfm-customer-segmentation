@@ -72,7 +72,7 @@ We used a **two-axis framework**: R (whether a customer has purchased recently) 
 6. The dataset has limited information about customers: there is no data on sales channels, real demographics or website behavior. Therefore, the segments are based only on transactions, and we cannot explain why At Risk customers stopped buying.
 
 ## Changelog
+- - **v2.2 (2026-12-02):** added a 4-slide summary (PDF + PPTX) and a budget estimate for the retention campaign.
 - **v2.1 (2026-11-29):** M recalculated as `quantity × unit_price` (see Limitations 5); data quality checks added to `rfm_analysis.sql`.
 - **v2 (2026-11):** fixed the R reference date (no `GETDATE()`), new four-segment design, tie-breaker for reproducible scores.
 - **v1:** first version of the project.
-- v2.2 (2026-12-02): added a 4-slide summary; corrected the budget estimate (from lifetime spend to per-purchase spend over 60 days).
