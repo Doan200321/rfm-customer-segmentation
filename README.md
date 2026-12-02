@@ -10,6 +10,7 @@ Segmenting 9,191 e-commerce customers into four groups with RFM (Recency, Freque
 | File | Content |
 |---|---|
 | `rfm_analysis.sql` | Data checks, the RFM view `vw_rfm_customer`, output checks and data quality checks |
+| RFM_At_Risk_summary_VI.pdf | 4-slide summary for a marketing manager (Vietnamese): conclusion first, corrected budget |
 
 ## Approach
 
