@@ -11,6 +11,7 @@ Segmenting 9,191 e-commerce customers into four groups with RFM (Recency, Freque
 |---|---|
 | `rfm_analysis.sql` | Data checks, the RFM view `vw_rfm_customer`, output checks and data quality checks |
 | RFM_At_Risk_summary_VI.pdf | 4-slide summary for a marketing manager (Vietnamese): conclusion first, corrected budget |
+| RFM_At_Risk_summary_VI.pptx | Editable version of the slides 
 
 ## Approach
 
@@ -60,7 +61,7 @@ We used a **two-axis framework**: R (whether a customer has purchased recently) 
 
 1. **Customer distribution by segment:** Champions account for 35.3% of customers and 40.7% of revenue, At Risk for 22.5% and 26.1%, New for 24.7% and 19.5%, and Lost for 17.5% and 13.7%.
 2. **Main insight:** Each At Risk customer spends about as much as a Champion (≈96.0k vs ≈95.5k), and the At Risk segment accounts for 26% of revenue. These are high-value customers who haven't purchased recently.
-3. **Recommendation:** Run a retention campaign for the At Risk segment, for example personalized discounts on products they bought before and a short survey asking why they haven't purchased recently.
+3. **Recommendation:** Run a retention campaign for the At Risk segment, for example personalized discounts on products they bought before and a short survey asking why they haven't purchased recently. Estimated budget ceiling ≈ 0.94 million (2,069 customers × assumed 20% return × 2.7 purchases in 60 days × 826 per purchase); test on a small group first.
 
 ## Limitations
 1. Every customer has purchased at least once, so we cannot analyze customers who have never purchased.
@@ -74,3 +75,4 @@ We used a **two-axis framework**: R (whether a customer has purchased recently) 
 - **v2.1 (2026-11-29):** M recalculated as `quantity × unit_price` (see Limitations 5); data quality checks added to `rfm_analysis.sql`.
 - **v2 (2026-11):** fixed the R reference date (no `GETDATE()`), new four-segment design, tie-breaker for reproducible scores.
 - **v1:** first version of the project.
+- v2.2 (2026-12-02): added a 4-slide summary; corrected the budget estimate (from lifetime spend to per-purchase spend over 60 days).
